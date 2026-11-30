@@ -1,0 +1,12 @@
+{
+  "name": "SKATEGO SATHISH",
+  "short_name": "SKATEGO",
+  "id": "skatego-sathish-v3",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b132b",
+  "theme_color": "#0b132b",
+  "description": "SKATEGO SATHISH Skating Academy Manager. Manage students, attendance, fees, packages and batches.",
+  "icons": []
+}
