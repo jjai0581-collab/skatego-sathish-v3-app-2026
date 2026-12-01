@@ -9,10 +9,10 @@
   "theme_color": "#0b132b",
   "description": "SKATEGO SATHISH Skating Academy Manager. Manage students, attendance, fees, packages and batches.",
   "icons": [
-  {
-"src": "./skatego_sathish_app_icon.png"
-    "sizes": "512x512",
-    "type": "image/png"
-  }
-]
+    {
+      "src": "./skatego_sathish_app_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
