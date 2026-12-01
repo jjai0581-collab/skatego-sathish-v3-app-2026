@@ -2,17 +2,11 @@
   "name": "SKATEGO SATHISH",
   "short_name": "SKATEGO",
   "id": "skatego-sathish-v3",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#0b132b",
-  "theme_color": "#0b132b",
   "description": "SKATEGO SATHISH Skating Academy Manager. Manage students, attendance, fees, packages and batches.",
-  "icons": [
-    {
-      "src": "./skatego_sathish_app_icon.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
+  "start_url": "/skatego-sathish-v3-app-2026/",
+  "scope": "/skatego-sathish-v3-app-2026/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
 }
