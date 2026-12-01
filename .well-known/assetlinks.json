@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jjai0581_collab.twa",
+      "sha256_cert_fingerprints": [
+        "31:0F:AB:44:90:11:1F:27:D9:D2:78:19:3C:86:58:DA:42:17:B4:EF:CA:72:A7:C5:61:67:69:08:E2:9C:6F:B5"
+      ]
+    }
+  }
+]
